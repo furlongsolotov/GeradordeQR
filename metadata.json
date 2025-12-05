@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de QR Rei das Artes",
+  "description": "Gerador de QR Codes estáticos e vitalícios com assistência de IA para criação de conteúdo. Crie códigos para Wi-Fi, URLs, E-mail e Texto que nunca expiram.",
+  "requestFramePermissions": []
+}
